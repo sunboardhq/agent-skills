@@ -1,0 +1,14 @@
+{
+  "name": "sunboard",
+  "owner": {
+    "name": "Sunboard",
+    "url": "https://sunboardhq.com"
+  },
+  "plugins": [
+    {
+      "name": "sunboard",
+      "source": "./",
+      "description": "Run Sunboard from your assistant, and add Sunboard to your app's code."
+    }
+  ]
+}

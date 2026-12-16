@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sunboard": {
+      "type": "http",
+      "url": "https://app.sunboardhq.com/api/mcp"
+    }
+  }
+}

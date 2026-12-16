@@ -1,0 +1,19 @@
+{
+  "name": "sunboard",
+  "version": "1.0.0",
+  "description": "Run Sunboard from your assistant: your docs, your inbox and your numbers, and add Sunboard to your app's code.",
+  "author": {
+    "name": "Sunboard",
+    "url": "https://sunboardhq.com"
+  },
+  "homepage": "https://sunboardhq.com",
+  "license": "MIT",
+  "keywords": [
+    "sunboard",
+    "support",
+    "help",
+    "assistant"
+  ],
+  "privacyPolicyUrl": "https://sunboardhq.com/terms/privacy",
+  "termsOfServiceUrl": "https://sunboardhq.com/terms"
+}
