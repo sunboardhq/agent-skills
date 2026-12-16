@@ -20,7 +20,7 @@ This plugin lets your assistant run Sunboard for you.
 In Claude Code:
 
 ```bash
-claude plugin marketplace add <owner>/<repository>
+claude plugin marketplace add sunboardhq/agent-skills
 ```
 
 ```bash
@@ -30,7 +30,7 @@ claude plugin install sunboard@sunboard
 In another coding assistant, the skills alone:
 
 ```bash
-npx skills add <owner>/<repository>
+npx skills add sunboardhq/agent-skills
 ```
 
 ## Try
