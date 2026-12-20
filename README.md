@@ -15,6 +15,8 @@ This plugin lets your assistant run Sunboard for you.
   command line, which writes your keys to the env file so the secret never passes through the
   conversation.
 
+How to connect, what you can ask for and every tool: https://www.sunboardhq.com/mcp/setup
+
 ## Install
 
 In Claude Code:
